@@ -8,6 +8,16 @@ in the loop, so follow these rules exactly. When in doubt, do less.
 Site: https://unicostudios.in · Repo: Unicostudios/UnicoLatest · Deploys:
 Vercel builds `main` automatically on push.
 
+## Schedule update (21 Dec 2026)
+
+Overrides the cadence below. The agent now runs Monday, Wednesday and Friday
+and publishes 1 post per run (`postsPerRun` in `seo/config.json`). Open a
+branch named `blog-<slug>`, open a pull request and squash-merge it into
+`main` instead of pushing straight to `main`. The weekly report and email
+in sections 7 and 8 are replaced by a separate scheduled report task that
+emails unicostudioss@gmail.com every other day: do not write reports or send
+email from the publishing run. Everything else here still applies.
+
 ## 0. Kill switch
 
 Before doing anything, read `seo/config.json`. If `"paused": true`, write
