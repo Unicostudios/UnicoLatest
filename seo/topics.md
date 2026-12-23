@@ -7,7 +7,7 @@ Keep at least 15 open in Design and 15 in Development.
 ## Design studio
 - [ ] How much does brand identity design cost in Bangalore? (what's included at each level)
 - [x] Brand identity vs logo: what founders actually need before a fundraise
-- [ ] How to brief a design agency in India (template inside)
+- [x] How to brief a design agency in India (template inside)
 - [x] Website redesign checklist for startups in Bengaluru
 - [ ] SaaS product design agency vs in-house designer: when to hire which
 - [ ] What a design system is and when a startup needs one
