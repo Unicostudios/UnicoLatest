@@ -112,3 +112,5 @@ Test the live site yourself, then watch it for a few weeks. Launch day is the st
 Look for a team that starts with an audit, shows you real design directions, writes down the redirect plan, and hands over editable files and code. Ask who exactly will work on your project and what you receive at the end. Our own process is covered on the [services page](/services), and you can see real projects on [our work page](/work).
 
 If you're weighing a redesign and want an honest read on whether you need one, [tell us about the project](/contact). We'll say so if repairs are enough.
+
+Choosing a partner first? Read [how to brief a design agency in India](/blog/how-to-brief-a-design-agency-india) before you send anything out.

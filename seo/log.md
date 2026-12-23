@@ -6,3 +6,10 @@
 - Technical check (local production build): robots, sitemap, llms.txt all 200; all 33 sitemap URLs 200; one h1, meta description and canonical on every page.
 - Needs a human / observations: titles over ~60 characters on /, /services, /work, /blog, /contact, the five service landing pages and a few older blog posts (about 67-82 chars). Not changed this run; shorten if wanted. JSON-LD not individually validated.
 - Skipped topic "How much does brand identity cost in Bangalore?" this run because it needs real price data; picked the next topic instead.
+
+## 2026-12-23 (Wednesday)
+- Published: /blog/how-to-brief-a-design-agency-india (Design). Target: "how to brief a design agency" (India angle: GST, ownership of files, time zones, feedback channels).
+- Gap vs ranking pages (UK/US, no India detail): one-page template, decision-maker rule, India invoicing/contract notes. No statistics or prices used.
+- Backlinks added from website-redesign-checklist-startups and brand-website-app-consistency; topics and keywords updated.
+- Overrides applied: 1 post, branch + PR, no weekly report or email. Technical check of the full sitemap not run this run.
+- Issues: add_repo tool not available in this session; used the existing clone of origin. Still open: "How much does brand identity design cost in Bangalore?" needs real price data.

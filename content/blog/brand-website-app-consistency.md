@@ -94,3 +94,5 @@ If you'd like a second opinion on what you find, [talk to us](/contact). You can
 Planning a redesign to fix this? Use our [website redesign checklist for startups](/blog/website-redesign-checklist-startups).
 
 Related: if a fundraise is coming, read [brand identity vs logo: what founders actually need before a fundraise](/blog/brand-identity-vs-logo-fundraise).
+
+Before you hire anyone to fix this, write a one-page brief. Our guide on [how to brief a design agency in India](/blog/how-to-brief-a-design-agency-india) has a template.

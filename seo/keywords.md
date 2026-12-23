@@ -25,3 +25,4 @@ competing for the same search.
 | technical seo checklist nextjs | /blog/technical-seo-checklist-nextjs |
 | brand identity vs logo | /blog/brand-identity-vs-logo-fundraise |
 | nextjs vs wordpress startup website | /blog/nextjs-vs-wordpress-startup-website |
+| how to brief a design agency (india) | /blog/how-to-brief-a-design-agency-india |

@@ -115,5 +115,14 @@
     "title": "Next.js for marketing websites: why startups are moving off WordPress",
     "description": "Startups move marketing sites from WordPress to Next.js when they want faster pages, full control of design and a codebase that sits next to their product. WordPress remains a good choice when non-technical people publish often and ready-made plugins cover what the site needs.",
     "slug": "/blog/nextjs-vs-wordpress-startup-website"
+  },
+  {
+    "id": 14,
+    "img": "https://res.cloudinary.com/dmfisp8ue/image/upload/v1745333408/Unico_Studios_ksivf7.png",
+    "imgPos": "center",
+    "date": "December 23, 2026",
+    "title": "How to brief a design agency in India: a one-page template for founders",
+    "description": "To brief a design agency in India, write one page. Cover the business problem, who the work is for, what you have already tried, who signs off, your deadline and a budget range. Describe the problem, not the solution. A short, honest brief gets you sharper proposals than a long, vague one.",
+    "slug": "/blog/how-to-brief-a-design-agency-india"
   }
 ]
