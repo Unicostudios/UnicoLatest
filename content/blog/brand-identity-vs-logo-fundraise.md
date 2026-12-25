@@ -103,3 +103,5 @@ Be clear about constraints: existing product colours, a domain name already boug
 ## Next step
 
 If you're a founder with a raise ahead and a deck, site and product that don't match yet, we're happy to look at what you have and tell you honestly what is worth fixing first. You can [start a conversation here](/contact).
+
+Once the identity is settled, write it down: see [brand guidelines for startups that teams actually use](/blog/brand-guidelines-startups-teams-use).

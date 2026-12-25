@@ -96,3 +96,5 @@ Planning a redesign to fix this? Use our [website redesign checklist for startup
 Related: if a fundraise is coming, read [brand identity vs logo: what founders actually need before a fundraise](/blog/brand-identity-vs-logo-fundraise).
 
 Before you hire anyone to fix this, write a one-page brief. Our guide on [how to brief a design agency in India](/blog/how-to-brief-a-design-agency-india) has a template.
+
+To keep the system from drifting again, turn it into a short document your team will open: [brand guidelines for startups: what to include and what to cut](/blog/brand-guidelines-startups-teams-use).
