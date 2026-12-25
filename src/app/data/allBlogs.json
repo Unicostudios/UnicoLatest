@@ -124,5 +124,14 @@
     "title": "How to brief a design agency in India: a one-page template for founders",
     "description": "To brief a design agency in India, write one page. Cover the business problem, who the work is for, what you have already tried, who signs off, your deadline and a budget range. Describe the problem, not the solution. A short, honest brief gets you sharper proposals than a long, vague one.",
     "slug": "/blog/how-to-brief-a-design-agency-india"
+  },
+  {
+    "id": 15,
+    "img": "https://res.cloudinary.com/dmfisp8ue/image/upload/v1745333408/Unico_Studios_ksivf7.png",
+    "imgPos": "center",
+    "date": "December 25, 2026",
+    "title": "Brand guidelines for startups: what to include, what to cut, and how to get your team to use them",
+    "description": "Brand guidelines for a startup should be short enough to read in one sitting and specific enough to settle an argument. Include your logo rules, colour roles, two typefaces, a one-page voice guide and real examples. Cut the history, the philosophy and any rule nobody will check.",
+    "slug": "/blog/brand-guidelines-startups-teams-use"
   }
 ]

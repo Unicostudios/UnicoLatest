@@ -21,7 +21,7 @@ Keep at least 15 open in Design and 15 in Development.
 - [ ] Pitch deck design for startups raising in India: what investors notice
 - [ ] Choosing brand colours for a SaaS product: accessibility, dark mode and UI states
 - [ ] Typography for startups: picking two typefaces that work on web and in-app
-- [ ] Brand guidelines that teams actually use: what to include and what to cut
+- [x] Brand guidelines that teams actually use: what to include and what to cut
 - [ ] UX audit for SaaS: 15 problems we find in almost every dashboard
 - [ ] Designing empty states, onboarding and error messages for SaaS
 - [ ] Figma to code handoff: how to stop engineers rebuilding the design
