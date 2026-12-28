@@ -99,3 +99,5 @@ At Unico Studios the site is built in-house in Next.js and handed over with the 
 ## Which should you choose?
 
 Pick Next.js if you have developer support, care about speed and design control, and want the site to share a system with your product. Pick WordPress if editing by non-technical staff is the priority and plugins meet your needs. If you're unsure, [talk to us](/contact) and we'll give you a straight recommendation, including when that recommendation isn't us.
+
+Already on Next.js but slow? See how to fix [Core Web Vitals for a startup website](/blog/core-web-vitals-startup-website).

@@ -133,5 +133,14 @@
     "title": "Brand guidelines for startups: what to include, what to cut, and how to get your team to use them",
     "description": "Brand guidelines for a startup should be short enough to read in one sitting and specific enough to settle an argument. Include your logo rules, colour roles, two typefaces, a one-page voice guide and real examples. Cut the history, the philosophy and any rule nobody will check.",
     "slug": "/blog/brand-guidelines-startups-teams-use"
+  },
+  {
+    "id": 16,
+    "img": "https://res.cloudinary.com/dmfisp8ue/image/upload/v1745333408/Unico_Studios_ksivf7.png",
+    "imgPos": "center",
+    "date": "December 28, 2026",
+    "title": "Core Web Vitals for startup websites: how to fix LCP, CLS and INP in the right order",
+    "description": "A page passes Core Web Vitals when its Largest Contentful Paint is within 2.5 seconds, its Interaction to Next Paint is 200 milliseconds or less, and its Cumulative Layout Shift is 0.1 or less. On a startup marketing site, three fixes cover most failures: prioritise the hero image, give everything a size, and stop loading scripts you do not need on first paint.",
+    "slug": "/blog/core-web-vitals-startup-website"
   }
 ]

@@ -38,7 +38,7 @@ Keep at least 15 open in Design and 15 in Development.
 ## Development
 - [x] Next.js for marketing websites: why startups are moving off WordPress
 - [ ] Headless CMS options for a Next.js site (Sanity, Contentful, Payload, Markdown)
-- [ ] Core Web Vitals for startup websites: fixing LCP, CLS and INP
+- [x] Core Web Vitals for startup websites: fixing LCP, CLS and INP
 - [x] Technical SEO checklist for a Next.js website
 - [ ] How much does a startup website cost to build in India in 2026?
 - [ ] Website vs web app: what you actually need for your MVP
