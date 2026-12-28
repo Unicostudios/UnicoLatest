@@ -20,3 +20,11 @@
 - Backlinks added from brand-identity-vs-logo-fundraise and brand-website-app-consistency; topic ticked, keyword added.
 - Overrides applied: 1 post, branch + PR, no weekly report or email. Full-sitemap technical check not run.
 - Issues: add_repo tool not available; used the existing clone. Still open: "How much does brand identity design cost in Bangalore?" needs real price data. Considered a GEO-for-founders post but skipped: results are crowded and I could not verify claims about how AI engines choose sources in this run.
+
+## 2026-12-28 (Monday)
+- Published: /blog/core-web-vitals-startup-website (Development). Target: "core web vitals startup website" (how to fix LCP, CLS and INP, in order, on a Next.js marketing site).
+- Gap vs ranking pages (generic guides and a startup-budget guide): fix order, Next.js specifics, third-party script audit, mid-range phone testing in India. Only facts used: web.dev thresholds and statistics (top-cwv, vitals pages), named in the text. Poor thresholds and any ranking-effect claim left out because unverified.
+- Backlinks added from technical-seo-checklist-nextjs and nextjs-vs-wordpress-startup-website; topic ticked, keyword added.
+- Overrides applied: 1 post, branch + PR, no weekly report or email. Full-sitemap technical check not run.
+- Issues: add_repo tool not available; used the existing clone. Still open: "How much does brand identity design cost in Bangalore?" needs real price data.
+- Build note: plain `npm run build` fails here without Supabase env vars (api/leads); passed with placeholder env vars. Not a content issue; Vercel has the real vars.

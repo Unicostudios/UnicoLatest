@@ -72,7 +72,7 @@ Test with Google's Rich Results Test and confirm the JSON-LD parses as valid JSO
 
 ## What speed checks matter for Core Web Vitals?
 
-Pass the three Core Web Vitals on mobile: Largest Contentful Paint, Cumulative Layout Shift and Interaction to Next Paint. Speed affects rankings and also how many visitors stay long enough to enquire.
+Pass the three Core Web Vitals on mobile: Largest Contentful Paint, Cumulative Layout Shift and Interaction to Next Paint. Speed affects rankings and also how many visitors stay long enough to enquire. For the fixes in order, see our guide to [Core Web Vitals for startup websites](/blog/core-web-vitals-startup-website).
 
 - Use `next/image` with correct sizes; mark the hero image as priority.
 - Use `next/font` to avoid layout shift from font loading.

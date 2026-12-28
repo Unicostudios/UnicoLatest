@@ -27,3 +27,4 @@ competing for the same search.
 | nextjs vs wordpress startup website | /blog/nextjs-vs-wordpress-startup-website |
 | how to brief a design agency (india) | /blog/how-to-brief-a-design-agency-india |
 | brand guidelines for startups | /blog/brand-guidelines-startups-teams-use |
+| core web vitals startup website | /blog/core-web-vitals-startup-website |
