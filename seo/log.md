@@ -28,3 +28,10 @@
 - Overrides applied: 1 post, branch + PR, no weekly report or email. Full-sitemap technical check not run.
 - Issues: add_repo tool not available; used the existing clone. Still open: "How much does brand identity design cost in Bangalore?" needs real price data.
 - Build note: plain `npm run build` fails here without Supabase env vars (api/leads); passed with placeholder env vars. Not a content issue; Vercel has the real vars.
+
+## 2026-12-30 (Wednesday)
+- Skipped: no post published this run (quality gate).
+- Topic considered: "Website migration without losing SEO: redirects, sitemaps and checks" (Development). Ranking pages read: Search Engine Land (10-step marketer checklist, no redirect method, no staging/noindex) and Webflow (redirect map, staging noindex, 1/2/4 week checks, no Next.js). The gap is a developer-level Next.js migration guide.
+- Reason for skipping: the primary sources needed to verify the claims were not readable this run. Google Search Central (site move, 301 redirects) and the Next.js redirects docs both failed with a permission error. Without them I could not verify redirect status codes, redirect limits or Google's move guidance, so I did not write the post from memory.
+- Next run: pick the same topic again if the Google and Next.js docs can be fetched, otherwise pick a topic that needs no external facts (for example "Brand identity for D2C brands" or "Website copywriting for startups").
+- Issues: add_repo tool not available; used the existing clone. Full-sitemap technical check and build not run (log-only change). Still open: "How much does brand identity design cost in Bangalore?" needs real price data.
