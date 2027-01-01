@@ -35,3 +35,10 @@
 - Reason for skipping: the primary sources needed to verify the claims were not readable this run. Google Search Central (site move, 301 redirects) and the Next.js redirects docs both failed with a permission error. Without them I could not verify redirect status codes, redirect limits or Google's move guidance, so I did not write the post from memory.
 - Next run: pick the same topic again if the Google and Next.js docs can be fetched, otherwise pick a topic that needs no external facts (for example "Brand identity for D2C brands" or "Website copywriting for startups").
 - Issues: add_repo tool not available; used the existing clone. Full-sitemap technical check and build not run (log-only change). Still open: "How much does brand identity design cost in Bangalore?" needs real price data.
+
+## 2027-01-01 (Friday)
+- Published: /blog/website-copywriting-startups (Design). Target: "website copywriting for startups" / write website copy before design.
+- Gap vs ranking pages (Built In, Copyhackers, read this run): they cover order of work or generic conversion tactics; neither gives a page-by-page outline, section rules, handoff checklist or an agency-brief link. Post adds those. No statistics, prices or client claims used (an Unbounce figure quoted by one ranking page was left out as second-hand).
+- Backlinks added from website-redesign-checklist-startups and nextjs-vs-wordpress-startup-website; topic ticked, keyword added.
+- Overrides applied: 1 post, branch + PR, no weekly report or email. Full-sitemap technical check not run.
+- Issues: add_repo tool not available; used the existing clone. Still open: "How much does brand identity design cost in Bangalore?" needs real price data.

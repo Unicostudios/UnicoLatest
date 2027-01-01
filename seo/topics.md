@@ -27,7 +27,7 @@ Keep at least 15 open in Design and 15 in Development.
 - [ ] Figma to code handoff: how to stop engineers rebuilding the design
 - [ ] Dashboard design for B2B SaaS: layout patterns that scale
 - [ ] Mobile-first design for Indian users: low bandwidth, small screens, UPI flows
-- [ ] Website copywriting for startups: write the page before you design it
+- [x] Website copywriting for startups: write the page before you design it
 - [ ] Brand identity for D2C brands: packaging, Instagram and the website as one system
 - [ ] Landing page design that converts paid traffic from Meta ads
 - [ ] SaaS website design: what a homepage, pricing page and docs need

@@ -28,3 +28,4 @@ competing for the same search.
 | how to brief a design agency (india) | /blog/how-to-brief-a-design-agency-india |
 | brand guidelines for startups | /blog/brand-guidelines-startups-teams-use |
 | core web vitals startup website | /blog/core-web-vitals-startup-website |
+| website copywriting for startups | /blog/website-copywriting-startups |
