@@ -114,3 +114,5 @@ Look for a team that starts with an audit, shows you real design directions, wri
 If you're weighing a redesign and want an honest read on whether you need one, [tell us about the project](/contact). We'll say so if repairs are enough.
 
 Choosing a partner first? Read [how to brief a design agency in India](/blog/how-to-brief-a-design-agency-india) before you send anything out.
+
+Before you brief a designer, write the page copy first. Our guide to [website copywriting for startups](/blog/website-copywriting-startups) shows how to outline each page.

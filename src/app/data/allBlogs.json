@@ -142,5 +142,14 @@
     "title": "Core Web Vitals for startup websites: how to fix LCP, CLS and INP in the right order",
     "description": "A page passes Core Web Vitals when its Largest Contentful Paint is within 2.5 seconds, its Interaction to Next Paint is 200 milliseconds or less, and its Cumulative Layout Shift is 0.1 or less. On a startup marketing site, three fixes cover most failures: prioritise the hero image, give everything a size, and stop loading scripts you do not need on first paint.",
     "slug": "/blog/core-web-vitals-startup-website"
+  },
+  {
+    "id": 17,
+    "img": "https://res.cloudinary.com/dmfisp8ue/image/upload/v1745333408/Unico_Studios_ksivf7.png",
+    "imgPos": "center",
+    "date": "January 1, 2027",
+    "title": "Website copywriting for startups: write the page before you design it",
+    "description": "For a startup website, write the copy before the design. Give every page one job, outline it section by section, and write real words for each section. A designer can then lay out the message you actually have. You also avoid rewriting the page after the layout is approved, which is a common way for launch dates to slip.",
+    "slug": "/blog/website-copywriting-startups"
   }
 ]
